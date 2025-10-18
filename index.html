@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Teacher, My Inspiration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        }
+        
+        .story-text {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .icon-circle {
+            background-color: #eef2ff;
+            color: #4f46e5;
+        }
+        
+        .highlight {
+            background: linear-gradient(to top, rgba(167, 139, 250, 0.4) 0%, rgba(167, 139, 250, 0.4) 50%, transparent 50%);
+        }
+
+    </style>
+</head>
+<body class="text-gray-700">
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white text-center py-20 px-4">
+        <h1 class="text-4xl md:text-5xl font-bold fade-in-up">The Teacher Who Changed Everything</h1>
+        <p class="mt-4 text-xl opacity-90 fade-in-up" style="animation-delay: 0.2s;">A Story About a Teacher, a Strategy, and the Spirit of a "Khru"</p>
+    </div>
+
+    <!-- Main Story Content -->
+    <div class="container mx-auto max-w-4xl p-6 md:p-10">
+
+        <!-- Section 1: The Modern Blueprint -->
+        <div class="mb-16">
+            <div class="text-center fade-in-up">
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">First, let's talk about a modern hero: <span class="highlight">Sal Khan</span>.</h2>
+                <p class="text-lg text-gray-600">He showed the world a new way to teach.</p>
+                
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-12 text-center">
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="mx-auto w-16 h-16 rounded-full icon-circle flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-gray-800">Learn Until You Master It</h3>
+                    <p>He says we shouldn't move on until we truly understand something. No more gaps in our knowledge!</p>
+                </div>
+                <div class="fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="mx-auto w-16 h-16 rounded-full icon-circle flex items-center justify-center mb-4">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-gray-800">Flip the Classroom</h3>
+                    <p>Learn the basics at home, then use class time for exciting projects and real problem-solving with the teacher as a guide.</p>
+                </div>
+                <div class="fade-in-up" style="animation-delay: 0.6s;">
+                    <div class="mx-auto w-16 h-16 rounded-full icon-circle flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                    </div>
+                    <h3 class="font-bold text-xl text-gray-800">Make It Human</h3>
+                    <p>He teaches like a friend, making mistakes and figuring things out with you. It makes learning feel less scary and more fun.</p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-16 border-gray-200">
+
+        <!-- Section 2: The Personal Story -->
+        <div class="text-center fade-in-up">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2">Now, let me tell you about <span class="highlight">my favorite teacher.</span></h2>
+            <p class="text-lg text-gray-600">His name was Mr. Harrison, and he taught physics. He was doing what Sal Khan talks about, long before anyone had a name for it.</p>
+        </div>
+        
+        <div class="story-text mt-8 space-y-6 fade-in-up">
+            <p>Mr. Harrison’s classroom was not a quiet place. It was filled with the sound of discovery. Instead of long lectures, he gave us challenges. He'd start class by holding up a battery, a magnet, and a paperclip and ask, <strong class="text-indigo-600">"Can you build a motor with this?"</strong></p>
+            
+            <p>Our homework was to read the textbook. Our classwork was to build, to experiment, and sometimes, to fail. He walked around the room, not as a lecturer, but as a coach. He wouldn't give us the answers. Instead, he would ask questions like, <strong class="text-indigo-600">"That's interesting. Why do you think that happened?"</strong></p>
+            
+            <p>He taught us that it was okay to not know the answer right away. He cared more that we understood *why* our motor didn't work than if it spun perfectly on the first try. He made physics feel like a puzzle we were all solving together. He was our guide, our "Khru."</p>
+        </div>
+
+        <hr class="my-16 border-gray-200">
+
+        <!-- Section 3: My Teaching Pledge -->
+        <div class="bg-white rounded-2xl shadow-lg p-10 fade-in-up">
+            <div class="text-center">
+                 <div class="mx-auto w-16 h-16 rounded-full icon-circle flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">My Teaching Pledge</h2>
+                <p class="text-lg mt-2 text-gray-600">Inspired by Sal Khan and Mr. Harrison, this is my promise.</p>
+            </div>
+            <ul class="text-lg space-y-4 mt-8 list-disc list-inside">
+                <li><strong class="text-indigo-600">I will be a guide, not just a lecturer.</strong> I will start with questions and challenges to spark curiosity.</li>
+                <li><strong class="text-indigo-600">I will make my classroom a safe place to fail.</strong> We will celebrate learning from our mistakes together.</li>
+                <li><strong class="text-indigo-600">I will connect our learning to the real world.</strong> I want to show my students that knowledge is a tool to understand the world around them.</li>
+            </ul>
+        </div>
+
+    </div>
+    
+    <footer class="text-center py-10 mt-10">
+        <p class="text-gray-500">Thank you.</p>
+    </footer>
+
+</body>
+</html>
+
